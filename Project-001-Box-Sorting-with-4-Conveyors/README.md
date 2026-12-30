@@ -158,9 +158,15 @@ The simulation provides visual evidence of the PLC-controlled conveyor system an
 
 ## Simulation Demonstration
 
-The recorded demonstration is available in the Simulation folder.
+The following video demonstrates the operation of the four-conveyor box sorting system using Factory I/O.
 
-[View Simulation Demonstration](Simulation/Factory-IO-4-Conveyor-Box-Sorting-Demo.mp4)
+[Download the Factory I/O Simulation Demonstration](Simulation/Factory-IO-4-Conveyor-Box-Sorting-Demo.mp4)
+
+**File Format:** MP4  
+**File Size:** 176 MB  
+**Storage:** Git Large File Storage (LFS)
+
+Note: Due to the video file size, GitHub requires downloading the video for playback.
 
 ## Engineering Workflow
 
